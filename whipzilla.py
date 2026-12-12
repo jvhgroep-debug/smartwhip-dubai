@@ -4,9 +4,9 @@ from urllib.parse import quote
 import re
 root=Path(__file__).parent/'dist'
 content={
-'en':('CULINARY COLLECTION','Culinary N2O cylinder for whipped cream and culinary foams.','Order via WhatsApp','Hello, I would like to order through Smartwhip Dubai.\nProduct: Whipzilla Original\nPrice: AED 995 per cylinder\nQuantity: 1\nDelivery location in Dubai:\nPayment: cash on delivery\nPlease confirm stock, equipment compatibility, delivery time, delivery fees and total.'),
-'nl':('CULINAIR ASSORTIMENT','Culinaire N2O-cilinder voor slagroom en culinaire schuimen.','Bestel via WhatsApp','Hallo, ik wil bestellen via Smartwhip Dubai.\nProduct: Whipzilla Original\nPrijs: AED 995 per cilinder\nAantal: 1\nBezorglocatie in Dubai:\nBetaling: contant bij bezorging\nGraag voorraad, compatibiliteit, bezorgtijd, bezorgkosten en totaal bevestigen.'),
-'fr':('COLLECTION CULINAIRE','Bouteille de N2O culinaire pour la chantilly et les mousses culinaires.','Commander sur WhatsApp','Bonjour, je souhaite commander via Smartwhip Dubai.\nProduit : Whipzilla Original\nPrix : AED 995 par bouteille\nQuantité : 1\nAdresse de livraison à Dubaï :\nPaiement : espèces à la livraison\nMerci de confirmer le stock, la compatibilité, le délai, les frais de livraison et le total.')}
+'en':('CULINARY COLLECTION','Culinary N2O cylinder for whipped cream and culinary foams.','Order via WhatsApp','Hello, I would like to order through Smartwhip Dubai.\nProduct: Whipzilla Original\nPrice: AED 995 per cylinder\nQuantity:\nDelivery location in Dubai:\nPayment: cash on delivery\nPlease confirm stock, equipment compatibility, delivery time, delivery fees and total.'),
+'nl':('CULINAIR ASSORTIMENT','Culinaire N2O-cilinder voor slagroom en culinaire schuimen.','Bestel via WhatsApp','Hallo, ik wil bestellen via Smartwhip Dubai.\nProduct: Whipzilla Original\nPrijs: AED 995 per cilinder\nAantal:\nBezorglocatie in Dubai:\nBetaling: contant bij bezorging\nGraag voorraad, compatibiliteit, bezorgtijd, bezorgkosten en totaal bevestigen.'),
+'fr':('COLLECTION CULINAIRE','Bouteille de N2O culinaire pour la chantilly et les mousses culinaires.','Commander sur WhatsApp','Bonjour, je souhaite commander via Smartwhip Dubai.\nProduit : Whipzilla Original\nPrix : AED 995 par bouteille\nQuantité :\nAdresse de livraison à Dubaï :\nPaiement : espèces à la livraison\nMerci de confirmer le stock, la compatibilité, le délai, les frais de livraison et le total.')}
 for lang,(tag,desc,cta,message) in content.items():
  p=root/('' if lang=='en' else lang)/'index.html'
  s=p.read_text()

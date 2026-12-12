@@ -120,7 +120,7 @@ product_info={
  'Smartwhip Silver':{'en':'Premium nitrous oxide (N2O) cream charger for whipped cream and culinary foams. Confirm cylinder size and equipment compatibility. Price on request.','nl':'Premium lachgas-slagroomcilinder (N2O) voor slagroom en culinaire schuimen. Formaat en compatibiliteit vooraf bevestigen. Prijs op aanvraag.','fr':'Cylindre de crème au protoxyde d’azote (N2O) pour crème fouettée et mousses culinaires. Taille et compatibilité à confirmer. Prix sur demande.'},
  'Cream Deluxe Cylinder':{'en':'Cream Deluxe culinary N2O cylinder for whipped cream, velvety foams and aerated recipes with appropriate equipment. Listed price: AED 600 (previously AED 800). Confirm the exact size and fittings.','nl':'Cream Deluxe N2O-cilinder voor slagroom, fluweelzachte schuimen en luchtige recepten met geschikte apparatuur. Getoonde prijs: AED 600 (voorheen AED 800). Formaat en aansluitingen bevestigen.','fr':'Cylindre Cream Deluxe N2O pour crème fouettée, mousses veloutées et recettes aérées avec équipement adapté. Prix affiché : 600 AED (auparavant 800 AED). Taille et raccords à confirmer.'},
  'Cream Charger Tanks':{'en':'Culinary nitrous oxide (N2O) cream charger tanks. Ask about 3kg, 5kg and 10kg options, current stock, fittings and compatibility. Price on request.','nl':'Culinaire lachgastanks (N2O). Vraag naar varianten van 3 kg, 5 kg en 10 kg, voorraad, aansluitingen en compatibiliteit. Prijs op aanvraag.','fr':'Réservoirs de protoxyde d’azote (N2O) à usage culinaire. Renseignez-vous sur les options 3 kg, 5 kg et 10 kg, le stock, les raccords et la compatibilité. Prix sur demande.'}}
-def msg(product,lang,qty=1):
+def msg(product,lang,qty=''):
  desc=product_info[product][lang]
  if lang=='nl':return f'Hallo, ik wil bestellen:\nProduct: {product}\nProductomschrijving: {desc}\nAantal: {qty}\nBezorglocatie: Dubai\nBetaling: contant bij bezorging.\nGraag beschikbaarheid, bezorgtijd, bezorgkosten en totaal bevestigen.'
  if lang=='fr':return f'Bonjour, je souhaite commander :\nProduit : {product}\nDescription : {desc}\nQuantité : {qty}\nLivraison : Dubaï\nPaiement : en espèces à la livraison.\nMerci de confirmer la disponibilité, le délai, les frais et le total.'
@@ -173,7 +173,7 @@ class Localize(HTMLParser):
   if self.in_script and self.current_product:
    # Quantity changes retain the full description in the selected language.
    message=msg(self.current_product,self.lang,'__QTY__')
-   data="document.getElementById('qty').addEventListener('input',function(){const n=Math.max(1,Math.min(1000,Number(this.value)||1));document.getElementById('product-order').href='https://wa.me/31684227916?text='+encodeURIComponent("+json.dumps(message,ensure_ascii=False)+".replace('__QTY__',String(n)));});"
+   data="document.getElementById('qty').addEventListener('input',function(){const n=this.value.trim()===''?'':Math.max(1,Math.min(1000,Number(this.value)||1));document.getElementById('product-order').href='https://wa.me/31684227916?text='+encodeURIComponent("+json.dumps(message,ensure_ascii=False)+".replace('__QTY__',String(n)));});"
   elif self.tag=='title' and self.lang!='en':
    if self.current_product:data=self.current_product+(' Dubai | Lachgas N2O & Slagroompatronen' if self.lang=='nl' else ' Dubaï | Protoxyde d’azote N2O & Crème')
    elif self.slug=='privacy/':data='Privacybeleid | Smartwhip Dubai' if self.lang=='nl' else 'Confidentialité | Smartwhip Dubai'
