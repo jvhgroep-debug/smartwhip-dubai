@@ -10,6 +10,8 @@ content={
 for lang,(tag,desc,cta,message) in content.items():
  p=root/('' if lang=='en' else lang)/'index.html'
  s=p.read_text()
+ original_headings={'en':'Cream Chargers &amp;<br><em>Laughing Gas Dubai.</em>','nl':'Slagroompatronen &amp;<br><em>Lachgas in Dubai.</em>','fr':'Cartouches de crème &amp;<br><em>Gaz hilarant à Dubaï.</em>'}
+ s=re.sub(r'<h1[^>]*>.*?</h1>',lambda _: '<h1>'+original_headings[lang]+'</h1>',s,count=1,flags=re.S)
  s=re.sub(r'<!-- WHIPZILLA START -->.*?<!-- WHIPZILLA END -->','',s,flags=re.S)
  card=f'''<!-- WHIPZILLA START --><article class="product whipzilla-feature" id="whipzilla"><div class="whipzilla-image"><img src="/assets/whipzilla-original.webp" alt="Whipzilla Original N2O — AED 995" width="1024" height="1536" loading="lazy"></div><div class="whipzilla-info"><span class="tag">{tag}</span><h3>Whipzilla Original</h3><p>{desc}</p><div class="price">AED 995</div><a class="btn" href="https://wa.me/31684227916?text={quote(message)}">{cta}</a></div></article><!-- WHIPZILLA END -->'''
  assert '<div class="products">' in s
