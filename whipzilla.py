@@ -22,7 +22,7 @@ s=re.sub(r'/\* WHIPZILLA START \*/.*?/\* WHIPZILLA END \*/','',css.read_text(),f
 s+='''\n/* WHIPZILLA START */
 .whipzilla-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;padding:32px;border-color:#e9c36166}
 .whipzilla-feature:hover{transform:none}.whipzilla-image{width:100%;max-width:330px;margin:auto}.whipzilla-image img{display:block;width:100%;height:auto;border-radius:8px}.whipzilla-feature .tag{font-size:14px;letter-spacing:1px}.whipzilla-feature h3{font-size:clamp(28px,3vw,40px);margin-top:16px}.whipzilla-feature p{font-size:16px}.whipzilla-feature .price{font-size:36px}.whipzilla-feature .btn{font-size:16px;letter-spacing:0;white-space:normal;text-align:center}
-@media(max-width:800px){.whipzilla-feature{grid-template-columns:minmax(0,1fr);padding:22px;gap:18px}.whipzilla-image{max-width:330px}.whipzilla-feature .btn{padding-inline:12px}}
+@media(max-width:800px){.whipzilla-feature{display:block;padding:28px}.whipzilla-image{max-width:none;height:240px;display:flex;align-items:center;justify-content:center}.whipzilla-image img{width:auto;height:220px;max-width:100%;object-fit:contain}.whipzilla-feature h3{font-size:25px;margin:20px 0 6px}.whipzilla-feature .price{font-size:24px}.whipzilla-feature p{font-size:14px}.whipzilla-feature .btn{padding-inline:12px;font-size:14px}}
 /* WHIPZILLA END */\n'''
 css.write_text(s)
 print('Whipzilla first on EN/NL/FR homepages at AED 995 with localized WhatsApp messages.')
