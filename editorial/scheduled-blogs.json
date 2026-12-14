@@ -3,7 +3,7 @@
     "slot": "creamchargersdubai.com|2026-12-14|1",
     "publishAt": "2026-12-14T10:00:00+04:00",
     "datePublished": "2026-12-14T10:00:52+04:00",
-    "status": "deployment-pending",
+    "status": "public-verified",
     "slug": "blog/whipped-cream-dessert-service-planning/",
     "photo": "/assets/whipzilla-original.webp",
     "photoSource": "Owner-supplied original product photograph, already published in Whipzilla Original blog on 12 December 2026; not a generated packshot.",
@@ -96,6 +96,16 @@
         "contact": "Contact via WhatsApp",
         "manual": "Guide Dessert Whip du fabricant"
       }
-    }
+    },
+    "published": true,
+    "contentCommit": "4a7e330b776d25f8957a8ca9d52eacbc60758aef",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte matches with content commit: all three article pages, English blog index, sitemap and product photo on actual public domain."
+    },
+    "verifiedAt": "2026-12-14T10:02:42+04:00"
   }
 ]
