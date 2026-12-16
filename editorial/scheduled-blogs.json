@@ -107,5 +107,106 @@
       "evidence": "HTTP 200 and byte-for-byte matches with content commit: all three article pages, English blog index, sitemap and product photo on actual public domain."
     },
     "verifiedAt": "2026-12-14T10:02:42+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-16|1",
+    "publishAt": "2026-12-16T10:00:00+04:00",
+    "datePublished": "2026-12-16T10:00:00+04:00",
+    "status": "deployment-pending",
+    "slug": "blog/berry-cream-for-a-whipped-cream-dispenser/",
+    "photo": "/assets/smartwhip.webp",
+    "photoSource": "Existing Smartwhip Silver product photograph from the live Smartwhip Silver product page. The website already uses this asset in its English, Dutch and French product pages.",
+    "source": "https://culinary.isi.com/en-GB/culinary/about-isi/isi-product-support/gourmet-whip-support",
+    "languages": {
+      "en": {
+        "title": "How to prepare berry cream for a whipped cream dispenser",
+        "description": "Prepare a smooth berry cream base for café desserts. Learn when to strain fruit, what to check before filling and how to keep chunky toppings separate.",
+        "lead": "Blend the berry mixture until smooth, then pass it through a fine-mesh sieve before it goes into the whipped cream dispenser. Keep seeds, fruit pieces and thick toppings outside the dispenser so you can add them separately when plating.",
+        "sections": [
+          [
+            "Start with a recipe suited to your dispenser",
+            "Choose a cold dessert recipe that fits the intended use of your model. For raspberry or strawberry cream, mix and taste the base in a bowl or jug first. If the recipe includes a coulis or pieces of fruit for texture, keep those for plating."
+          ],
+          [
+            "Strain the finished mixture into a clean jug",
+            "Pass the blended base through a fine-mesh sieve and check what remains on the mesh. Even a purée that looks smooth in the blender can contain small seeds or fibres. If the base is too thick to pass through the sieve easily, reconsider the recipe or serve the fruit as a separate garnish. The iSi Gourmet Whip guide specifically recommends using a sieve to catch solids and seeds."
+          ],
+          [
+            "Check the manual before filling",
+            "Check your exact model’s instructions for the temperature of the mixture, the maximum fill line and the approved charger format. iSi’s instructions apply to the Gourmet Whip. For other dispensers, use their own manufacturer guidance and stick to approved accessories and supplies."
+          ],
+          [
+            "Choose where the fruit belongs on the plate",
+            "Try the strained berry cream with a plain waffle or a slice of sponge cake. For a cheesecake, you can keep the cream plain and spoon berry compote underneath or alongside it. Record which version you use on the recipe sheet, including the ingredients, so the next shift can reproduce it."
+          ]
+        ],
+        "photoAlt": "Blue Smartwhip Silver culinary cream charger cylinder",
+        "read": "Read the berry cream guide",
+        "back": "Back to the blog",
+        "products": "See culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi Gourmet Whip manufacturer guide"
+      },
+      "nl": {
+        "title": "Zo bereid je bessenroom voor een slagroomspuit",
+        "description": "Maak een gladde bessenroombasis voor cafédesserts. Lees wanneer je fruit zeeft, wat je vóór het vullen controleert en hoe je grove toppings apart houdt.",
+        "lead": "Pureer het bessenmengsel glad en haal het door een fijne zeef voordat het in de slagroomspuit gaat. Houd pitjes, stukjes fruit en dikke toppings apart om ze bij het opmaken van het dessert toe te voegen.",
+        "sections": [
+          [
+            "Kies een recept dat past bij je slagroomspuit",
+            "Gebruik een koud dessertrecept dat geschikt is voor het beoogde gebruik van jouw model. Meng en proef de basis voor frambozen- of aardbeienroom eerst in een kom of maatbeker. Houd de coulis of stukjes fruit die voor structuur zorgen apart tot het opmaken."
+          ],
+          [
+            "Zeef het mengsel boven een schone maatbeker",
+            "Haal de gemengde basis door een fijne zeef en kijk wat er achterblijft. Ook in een puree die glad oogt, kunnen nog kleine pitjes of vezels zitten. Is de basis te dik om gemakkelijk door de zeef te lopen? Kies dan een ander recept of serveer het fruit apart. De iSi-handleiding voor de Gourmet Whip adviseert een zeef om vaste deeltjes en pitjes op te vangen."
+          ],
+          [
+            "Raadpleeg de handleiding voordat je vult",
+            "Controleer voor jouw model de instructies over de temperatuur van het mengsel, de maximale vulgrens en het goedgekeurde patroonformaat. De iSi-instructies gelden voor de Gourmet Whip. Gebruik bij andere slagroomspuiten de handleiding van de betreffende fabrikant en houd je aan de goedgekeurde accessoires en benodigdheden."
+          ],
+          [
+            "Bepaal waar het fruit op het bord komt",
+            "Probeer de gezeefde bessenroom bij een gewone wafel of een plak luchtige cake. Bij cheesecake kun je de room naturel houden en bessencompote eronder of ernaast scheppen. Noteer op de receptkaart welke versie je gebruikt en welke ingrediënten erin zitten, zodat de volgende ploeg die kan namaken."
+          ]
+        ],
+        "photoAlt": "Blauwe Smartwhip Silver-cilinder voor culinair gebruik",
+        "read": "Lees de gids voor bessenroom",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Handleiding van iSi voor de Gourmet Whip"
+      },
+      "fr": {
+        "title": "Préparer une crème aux fruits rouges pour un siphon à chantilly",
+        "description": "Préparez une crème lisse aux fruits rouges pour vos desserts. Découvrez quand filtrer le mélange et quoi vérifier avant de remplir le siphon.",
+        "lead": "Mixez le mélange aux fruits rouges, puis passez-le au tamis fin avant de le verser dans le siphon. Gardez les pépins, les morceaux de fruits et les garnitures épaisses à part pour le dressage.",
+        "sections": [
+          [
+            "Choisir une recette adaptée au siphon",
+            "Choisissez une recette froide adaptée à votre modèle. Pour une crème à la fraise ou à la framboise, mélangez et goûtez d’abord la préparation dans un bol ou un pichet. Gardez le coulis et les morceaux destinés à apporter de la texture pour le dressage."
+          ],
+          [
+            "Filtrer la préparation dans un pichet propre",
+            "Passez la préparation au tamis fin et regardez ce qui reste dans le tamis. Une purée qui paraît lisse peut contenir de petits pépins ou des fibres. Si la préparation passe difficilement, changez de recette ou proposez les fruits en garniture séparée. Le guide iSi du Gourmet Whip recommande de filtrer pour retenir les morceaux et les pépins."
+          ],
+          [
+            "Consulter la notice avant le remplissage",
+            "Vérifiez la notice de votre modèle pour connaître la température de la préparation, le niveau maximal de remplissage et le format de cartouche approuvé. Les instructions d’iSi concernent ici le Gourmet Whip. Pour les autres siphons, suivez la notice du fabricant et utilisez les accessoires et consommables approuvés."
+          ],
+          [
+            "Prévoir la place du fruit dans l’assiette",
+            "Essayez la crème filtrée avec une gaufre nature ou une part de génoise. Pour un cheesecake, vous pouvez garder une crème nature et servir la compotée de fruits rouges dessous ou à côté. Notez la version et les ingrédients sur la fiche recette pour que l’équipe suivante puisse la reproduire."
+          ]
+        ],
+        "photoAlt": "Cylindre bleu Smartwhip Silver pour usage culinaire",
+        "read": "Lire le guide sur la crème aux fruits rouges",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Notice du fabricant iSi pour le Gourmet Whip"
+      }
+    },
+    "photoWidth": 92,
+    "photoHeight": 307
   }
 ]

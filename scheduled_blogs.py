@@ -33,14 +33,18 @@ for p in posts:
   wa=re.search(r'href="(https://wa.me/[^"]+)"',home)[1]
   flags={'en':'🇬🇧 English','nl':'🇳🇱 Nederlands','fr':'🇫🇷 Français'}
   bar='<nav class="whipzilla-blog-languages" aria-label="Language">'+''.join(f'<a href="{route(l,slug)}" lang="{l}" hreflang="{l}"'+(' aria-current="page"' if l==lang else '')+'>'+flags[l]+'</a>' for l in flags)+'</nav>'
-  body=f'<main><article class="article blog-article whipzilla-blog">{bar}<div class="crumb"><a href="{route(lang,"blog/")}">{e(c["back"])}</a></div><p class="eyebrow">{label}</p><h1>{e(c["title"])}</h1><p class="blog-lead">{e(c["lead"])}</p><figure class="whipzilla-blog-image"><img src="{image}" alt="{e(c["photoAlt"])}" width="1024" height="1536" loading="lazy"></figure>'
+  image_width=p.get('photoWidth',1024)
+  image_height=p.get('photoHeight',1536)
+  image_style=f' style="max-width:{image_width}px;margin-inline:auto"' if 'photoWidth' in p else ''
+  card_style=f'object-fit:contain;max-width:{image_width}px;margin-inline:auto' if 'photoWidth' in p else 'object-fit:contain'
+  body=f'<main><article class="article blog-article whipzilla-blog">{bar}<div class="crumb"><a href="{route(lang,"blog/")}">{e(c["back"])}</a></div><p class="eyebrow">{label}</p><h1>{e(c["title"])}</h1><p class="blog-lead">{e(c["lead"])}</p><figure class="whipzilla-blog-image"><img src="{image}" alt="{e(c["photoAlt"])}" width="{image_width}" height="{image_height}" loading="lazy"{image_style}></figure>'
   for h,t in c['sections']:body+=f'<h2>{e(h)}</h2><p>{e(t)}</p>'
   body+=f'<p><a href="{e(p["source"])}">{e(c["manual"])}</a></p><h2>{e(c["products"])}</h2><div class="area-links"><a href="{route(lang,"smartwhip-silver/")}">Smartwhip Silver</a><a href="{route(lang,"cream-deluxe-cylinder/")}">Cream Deluxe</a><a href="{route(lang,"blog/whipzilla-original-dubai/")}">Whipzilla Original</a></div><div class="actions"><a class="btn" href="{wa}">{e(c["contact"])}</a></div></article></main>'
   dest=root/route(lang,slug).lstrip('/');dest.mkdir(parents=True,exist_ok=True);(dest/'index.html').write_text(prefix+body+footer)
   listing=root/route(lang,'blog/').lstrip('/')/'index.html';s=listing.read_text()
   marker='SCHEDULED BLOG '+slug
   s=re.sub(r'<!-- '+re.escape(marker)+r' -->.*?<!-- /'+re.escape(marker)+r' -->','',s,flags=re.S)
-  card=f'<!-- {marker} --><article class="blog-card"><img src="{image}" alt="{e(c["photoAlt"])}" loading="lazy" style="object-fit:contain"><div><span class="eyebrow">{label}</span><h2>{e(c["title"])}</h2><p>{e(c["lead"])}</p><a class="btn outline" href="{route(lang,slug)}">{e(c["read"])}</a></div></article><!-- /{marker} -->'
+  card=f'<!-- {marker} --><article class="blog-card"><img src="{image}" alt="{e(c["photoAlt"])}" loading="lazy" style="{card_style}"><div><span class="eyebrow">{label}</span><h2>{e(c["title"])}</h2><p>{e(c["lead"])}</p><a class="btn outline" href="{route(lang,slug)}">{e(c["read"])}</a></div></article><!-- /{marker} -->'
   idx=s.index('</h1>')+len('</h1>');listing.write_text(s[:idx]+card+s[idx:])
   sitemap=root/'sitemap.xml';s=sitemap.read_text()
   if url not in s:s=s.replace('</urlset>','<url><loc>'+url+'</loc></url></urlset>')
