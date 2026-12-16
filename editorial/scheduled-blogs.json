@@ -112,7 +112,7 @@
     "slot": "creamchargersdubai.com|2026-12-16|1",
     "publishAt": "2026-12-16T10:00:00+04:00",
     "datePublished": "2026-12-16T10:00:00+04:00",
-    "status": "deployment-pending",
+    "status": "public-verified",
     "slug": "blog/berry-cream-for-a-whipped-cream-dispenser/",
     "photo": "/assets/smartwhip.webp",
     "photoSource": "Existing Smartwhip Silver product photograph from the live Smartwhip Silver product page. The website already uses this asset in its English, Dutch and French product pages.",
@@ -207,6 +207,16 @@
       }
     },
     "photoWidth": 92,
-    "photoHeight": 307
+    "photoHeight": 307,
+    "published": true,
+    "contentCommit": "c5ab8c2cca97bb3d4417b35c72f3a73b0c612c7e",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 with exact deployed content for all three article and index URLs, sitemap and existing product photo."
+    },
+    "verifiedAt": "2026-12-16T10:00:47+04:00"
   }
 ]
