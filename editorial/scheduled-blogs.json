@@ -223,7 +223,7 @@
     "slot": "creamchargersdubai.com|2026-12-18|1",
     "publishAt": "2026-12-18T10:00:00+04:00",
     "datePublished": "2026-12-18T10:00:13+04:00",
-    "status": "deployment-pending",
+    "status": "public-verified",
     "slug": "blog/how-to-clean-a-whipped-cream-dispenser/",
     "photo": "/assets/deluxe.webp",
     "photoWidth": 114,
@@ -318,6 +318,16 @@
         "contact": "Contact via WhatsApp",
         "manual": "Guide de nettoyage iSi du Cream Profi Whip"
       }
-    }
+    },
+    "published": true,
+    "contentCommit": "34cace5725df08b48962c39cdc47359594e281ed",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte match with the content commit for all three localized article pages and blog indexes, sitemap and the existing product photograph."
+    },
+    "verifiedAt": "2026-12-18T10:00:54+04:00"
   }
 ]
