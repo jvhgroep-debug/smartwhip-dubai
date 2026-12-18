@@ -218,5 +218,106 @@
       "evidence": "HTTP 200 with exact deployed content for all three article and index URLs, sitemap and existing product photo."
     },
     "verifiedAt": "2026-12-16T10:00:47+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-18|1",
+    "publishAt": "2026-12-18T10:00:00+04:00",
+    "datePublished": "2026-12-18T10:00:13+04:00",
+    "status": "deployment-pending",
+    "slug": "blog/how-to-clean-a-whipped-cream-dispenser/",
+    "photo": "/assets/deluxe.webp",
+    "photoWidth": 114,
+    "photoHeight": 305,
+    "photoSource": "Existing Cream Deluxe Cylinder product photograph published on the English, Dutch and French Cream Deluxe product pages.",
+    "source": "https://culinary.isi.com/en-GB/culinary/about-isi/isi-product-support/cream-profi-whip-support",
+    "languages": {
+      "en": {
+        "title": "How to clean a whipped cream dispenser after café service",
+        "description": "A café closing checklist for cleaning a whipped cream dispenser, from checking that it is depressurised to washing, drying and checking the parts.",
+        "lead": "After the last order, empty and fully depressurise the dispenser as directed in your model’s manual before opening it. Then wash the removable parts, let them dry and check the gasket and nozzle before the next shift.",
+        "sections": [
+          [
+            "Check the model before taking it apart",
+            "Keep the manual accessible at the station. Follow its instructions for emptying and depressurising the dispenser before removing the head. If you cannot confirm the pressure has been released, leave the head in place and consult the manufacturer’s guidance."
+          ],
+          [
+            "Clean the nozzle, valve and gasket",
+            "Once the dispenser is safe to open, remove only the parts the manual identifies as removable. The iSi Cream Profi Whip guide recommends washing the parts with water and washing-up liquid and using a cleaning brush to remove cream residue from the spout and head valve. Check your own manual before putting any parts in a dishwasher."
+          ],
+          [
+            "Dry and check the parts for the next shift",
+            "Follow the model’s drying and storage instructions. For the Cream Profi Whip, iSi recommends letting the parts air-dry and storing the unit disassembled. Set the clean parts together so the morning team can spot a missing nozzle or gasket. If a seal is damaged, check the manufacturer’s parts list for the correct replacement."
+          ],
+          [
+            "Add one line to the closing checklist",
+            "Record which dispenser was cleaned and flag any missing or worn parts. When restocking culinary supplies, use the dispenser model and the manufacturer’s approved charger format to compare products."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe culinary cream charger cylinder shown on the product page",
+        "read": "Read the dispenser cleaning guide",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi Cream Profi Whip cleaning guide"
+      },
+      "nl": {
+        "title": "Een slagroomspuit schoonmaken na de caféservice",
+        "description": "Een praktische afsluitcheck voor cafés. Controleer of de slagroomspuit drukloos is en lees hoe je de onderdelen wast, droogt en controleert.",
+        "lead": "Maak de slagroomspuit na de laatste bestelling leeg en volledig drukloos volgens de handleiding van jouw model. Open hem pas daarna. Was de losse onderdelen, laat ze drogen en controleer de afdichting en spuitmond voor de volgende dienst.",
+        "sections": [
+          [
+            "Controleer het model voordat je de spuit uit elkaar haalt",
+            "Houd de handleiding bij de werkplek. Volg de instructies om de slagroomspuit leeg en drukloos te maken voordat je de kop verwijdert. Kun je niet bevestigen dat alle druk weg is? Laat de kop zitten en raadpleeg de fabrikant."
+          ],
+          [
+            "Maak de spuitmond, het ventiel en de afdichting schoon",
+            "Haal alleen de onderdelen los die de handleiding als uitneembaar aanwijst. Voor de Cream Profi Whip adviseert iSi water en afwasmiddel en een reinigingsborsteltje om roomresten uit de spuitmond en het kopventiel te halen. Kijk in de handleiding van jouw model welke onderdelen in de vaatwasser mogen."
+          ],
+          [
+            "Droog en controleer de onderdelen voor de volgende dienst",
+            "Volg de droog- en bewaarinstructies van jouw model. Voor de Cream Profi Whip adviseert iSi de onderdelen aan de lucht te laten drogen en het apparaat gedemonteerd te bewaren. Leg de schone onderdelen bij elkaar, zodat de ochtendploeg een ontbrekende spuitmond of afdichting meteen opmerkt. Zoek bij een beschadigde afdichting het juiste vervangende onderdeel op in de onderdelenlijst van de fabrikant."
+          ],
+          [
+            "Neem de slagroomspuit op in de afsluitcheck",
+            "Noteer welke slagroomspuit is schoongemaakt en geef door welke onderdelen ontbreken of versleten zijn. Gebruik bij het aanvullen van je culinaire benodigdheden het model en het door de fabrikant goedgekeurde patroonformaat om producten te vergelijken."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe-cilinder voor culinair gebruik op de bestaande productfoto",
+        "read": "Lees de schoonmaakgids",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Schoonmaakinstructies van iSi voor de Cream Profi Whip"
+      },
+      "fr": {
+        "title": "Nettoyer un siphon à chantilly après le service au café",
+        "description": "Une checklist de fermeture pour vérifier que le siphon est dépressurisé, puis laver, sécher et contrôler ses pièces.",
+        "lead": "Après la dernière commande, videz et dépressurisez entièrement le siphon selon la notice de votre modèle avant de l’ouvrir. Lavez les pièces amovibles, laissez-les sécher et vérifiez le joint et l’embout avant le prochain service.",
+        "sections": [
+          [
+            "Vérifier le modèle avant le démontage",
+            "Gardez la notice près du poste. Suivez les instructions pour vider et dépressuriser le siphon avant de retirer la tête. Si vous ne pouvez pas confirmer que la pression est entièrement retombée, laissez la tête en place et consultez les indications du fabricant."
+          ],
+          [
+            "Nettoyer l’embout, la valve et le joint",
+            "Retirez uniquement les pièces désignées comme amovibles dans la notice. Pour le Cream Profi Whip, iSi recommande de laver les pièces à l’eau avec du liquide vaisselle et de retirer les résidus de crème de l’embout et de la valve à l’aide d’une brosse. Vérifiez dans votre notice quelles pièces passent au lave-vaisselle."
+          ],
+          [
+            "Sécher et contrôler les pièces",
+            "Suivez les consignes de séchage et de rangement de votre modèle. Pour le Cream Profi Whip, iSi conseille de laisser sécher les pièces à l’air et de ranger l’appareil démonté. Regroupez les pièces propres afin que l’équipe suivante repère tout joint ou embout manquant. Si un joint est abîmé, recherchez la référence de remplacement dans la liste de pièces du fabricant."
+          ],
+          [
+            "Ajouter une ligne à la checklist de fermeture",
+            "Notez quel siphon a été nettoyé et signalez toute pièce manquante ou usée. Pour comparer les consommables culinaires, utilisez la référence du siphon et le format de cartouche approuvé par le fabricant."
+          ]
+        ],
+        "photoAlt": "Cylindre culinaire Cream Deluxe sur la photo de la fiche produit",
+        "read": "Lire le guide de nettoyage",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Guide de nettoyage iSi du Cream Profi Whip"
+      }
+    }
   }
 ]
