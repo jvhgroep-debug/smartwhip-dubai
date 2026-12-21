@@ -329,5 +329,106 @@
       "evidence": "HTTP 200 and byte-for-byte match with the content commit for all three localized article pages and blog indexes, sitemap and the existing product photograph."
     },
     "verifiedAt": "2026-12-18T10:00:54+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-21|1",
+    "publishAt": "2026-12-21T10:00:00+04:00",
+    "slug": "blog/whipped-cream-topping-for-iced-coffee/",
+    "photo": "/assets/smartwhip.webp",
+    "photoWidth": 92,
+    "photoHeight": 307,
+    "photoSource": "Existing Smartwhip Silver product photograph from the EN, NL and FR product pages, verified on the public domain.",
+    "source": "https://culinary.isi.com/en-GB/culinary/about-isi/isi-product-support/cream-profi-whip-support",
+    "languages": {
+      "en": {
+        "title": "How to serve a whipped cream topping on iced coffee",
+        "description": "A barista’s guide to serving whipped cream on iced coffee, from balancing sweetness and choosing a glass to keeping the topping consistent.",
+        "lead": "Build the iced coffee first, leave enough space in the glass and add a measured portion of cold whipped cream just before handing it over. Taste the coffee and topping together before setting the recipe for your menu.",
+        "sections": [
+          [
+            "Balance the sweetness in the finished drink",
+            "Start with the café’s regular iced latte and compare it with the same drink topped with lightly sweetened cream. If the latte already contains a syrup, try a plain cream topping first. Taste through the cream and the coffee together to decide where the sweetness belongs."
+          ],
+          [
+            "Leave room above the ice",
+            "Set a fill line for the coffee and milk so every glass has space for the topping. Add the cream at the handoff and check that your takeaway lid clears it. Dust with cocoa at the end if it suits the drink. Keep crunchy garnishes on the surface."
+          ],
+          [
+            "Use the dispenser instructions for your model",
+            "If you use a culinary cream dispenser, prepare the cold mixture separately and observe the fill line and approved charger specified in its manual. The iSi Cream Profi Whip guide gives model-specific instructions. Check the manual for the dispenser you actually use before selecting any supplies."
+          ],
+          [
+            "Make a sample for the barista team",
+            "Write down the glass size, ice and coffee amounts, and the topping portion on the recipe card. Take a reference photo of the finished drink for your own team. Check the first glass against that reference at the start of a shift and keep the dairy ingredient information available."
+          ]
+        ],
+        "photoAlt": "Blue Smartwhip Silver culinary cream charger cylinder",
+        "read": "Read the iced coffee topping guide",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi Cream Profi Whip manufacturer guide"
+      },
+      "nl": {
+        "title": "Zo serveer je ijskoffie met een slagroomtopping",
+        "description": "Een praktische baristagids voor ijskoffie met slagroom. Stem de zoetheid af, kies het glas en serveer telkens dezelfde topping.",
+        "lead": "Maak eerst de ijskoffie en laat bovenin het glas ruimte vrij. Voeg vlak voor het serveren een vaste portie koude slagroom toe. Proef de koffie en de topping samen voordat je het recept op de kaart zet.",
+        "sections": [
+          [
+            "Stem de zoetheid af op de hele drank",
+            "Begin met de gewone iced latte van je café. Proef die naast dezelfde latte met lichtgezoete slagroom. Zit er al siroop in de koffie? Probeer dan eerst room zonder suiker. Proef room en koffie samen om te bepalen waar je de zoetheid wilt."
+          ],
+          [
+            "Houd ruimte vrij boven het ijs",
+            "Spreek een vulhoogte voor koffie en melk af, zodat er in elk glas ruimte overblijft. Voeg de slagroom bij het uitserveren toe. Controleer bij afhaalbekers of de deksel de topping vrijlaat. Werk eventueel af met cacao. Knapperige garnering gaat bovenop."
+          ],
+          [
+            "Volg de handleiding van jouw slagroomspuit",
+            "Bereid bij gebruik van een culinaire slagroomspuit het koude mengsel apart. Houd je aan de vulgrens en gebruik het patroon dat de fabrikant voor jouw model voorschrijft. De handleiding van iSi bevat instructies voor de Cream Profi Whip. Raadpleeg de handleiding van je eigen apparaat voordat je benodigdheden kiest."
+          ],
+          [
+            "Maak een voorbeeld voor het baristateam",
+            "Noteer de glasgrootte, hoeveel ijs en koffie je gebruikt en de portie slagroom op de receptkaart. Maak voor je eigen team een foto van het eindresultaat. Vergelijk het eerste glas van iedere dienst met dat voorbeeld en houd de informatie over zuivelingrediënten bij de hand."
+          ]
+        ],
+        "photoAlt": "Blauwe Smartwhip Silver-cilinder voor culinair gebruik",
+        "read": "Lees de gids voor ijskoffie met slagroom",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Handleiding van iSi voor de Cream Profi Whip"
+      },
+      "fr": {
+        "title": "Servir un café glacé garni de crème fouettée",
+        "description": "Un guide pratique pour les baristas. Équilibrez le sucre, choisissez le verre et dosez la crème fouettée sur un café glacé.",
+        "lead": "Préparez d’abord le café glacé et laissez de la place en haut du verre. Ajoutez une portion mesurée de crème fouettée froide juste avant de servir. Goûtez le café et la garniture ensemble avant de fixer la recette.",
+        "sections": [
+          [
+            "Équilibrer le sucre dans la boisson",
+            "Comparez le latte glacé habituel du café avec le même latte garni de crème légèrement sucrée. Si le latte contient déjà du sirop, essayez d’abord une crème nature. Goûtez ensemble le café et la crème pour choisir où ajouter le sucre."
+          ],
+          [
+            "Laisser de la place au-dessus des glaçons",
+            "Fixez un niveau de remplissage pour le café et le lait afin de garder assez de place pour la crème. Ajoutez-la au moment du service et vérifiez que le couvercle ne touche pas la garniture. Si la recette s’y prête, saupoudrez de cacao. Ajoutez les garnitures croquantes sur le dessus."
+          ],
+          [
+            "Suivre la notice du modèle utilisé",
+            "Si vous utilisez un siphon culinaire, préparez le mélange froid à part. Respectez le niveau maximal et le format de cartouche indiqué dans la notice. Le guide iSi concerne le Cream Profi Whip. Consultez la notice du siphon utilisé avant de choisir les consommables."
+          ],
+          [
+            "Préparer un exemple pour les baristas",
+            "Notez la taille du verre, les quantités de glaçons et de café et la portion de crème sur la fiche recette. Prenez une photo du résultat pour l’équipe. Comparez le premier verre du service à cet exemple et gardez les informations sur les ingrédients laitiers à portée de main."
+          ]
+        ],
+        "photoAlt": "Cylindre bleu Smartwhip Silver pour usage culinaire",
+        "read": "Lire le guide sur le café glacé",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Notice du fabricant iSi pour le Cream Profi Whip"
+      }
+    },
+    "datePublished": "2026-12-21T10:02:33+04:00",
+    "status": "deployment-pending"
   }
 ]
