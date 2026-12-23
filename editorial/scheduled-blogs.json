@@ -540,6 +540,16 @@
       }
     },
     "datePublished": "2026-12-23T10:06:10+04:00",
-    "status": "deployment-pending"
+    "status": "public-verified",
+    "published": true,
+    "contentCommit": "6c8b123816218a3f98ba6042a0d9af2c008dc6e8",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte match with build for the three localized article and index URLs, sitemap, and existing product photograph."
+    },
+    "verifiedAt": "2026-12-23T10:07:27+04:00"
   }
 ]
