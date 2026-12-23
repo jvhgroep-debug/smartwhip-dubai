@@ -440,5 +440,106 @@
       "evidence": "HTTP 200 and byte-for-byte match for all three article pages and blog indexes, sitemap and the existing product photograph."
     },
     "verifiedAt": "2026-12-21T10:03:14+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-23|1",
+    "publishAt": "2026-12-23T10:00:00+04:00",
+    "slug": "blog/yogurt-dressing-with-a-culinary-siphon/",
+    "photo": "/assets/deluxe.webp",
+    "photoWidth": 114,
+    "photoHeight": 305,
+    "photoSource": "Existing Cream Deluxe product photograph on the English, Dutch and French Cream Deluxe Cylinder pages.",
+    "source": "https://culinary.isi.com/en-GB/culinary/recipes/yogurt-sour-cream-dressing",
+    "languages": {
+      "en": {
+        "title": "How to serve a light yogurt dressing with a culinary siphon",
+        "description": "Prepare a smooth yogurt dressing for a culinary siphon. Taste it with the salad, plate it at the pass and keep fresh herbs for the finish.",
+        "lead": "Use a smooth, chilled yogurt dressing made from a recipe suitable for your siphon. Taste it on the actual salad before service and add it at the pass. Scatter fresh herbs over the plate for a distinct flavour and texture.",
+        "sections": [
+          [
+            "Pick a smooth base for the dish",
+            "Start with a manufacturer recipe such as iSi’s yogurt and sour cream dressing. Whisk the base separately until even and taste a spoonful with the dish. For roasted beetroot, try a tangier dressing. With bitter leaves, check whether a little sweetness gives the plate a better balance."
+          ],
+          [
+            "Plan where the dressing goes",
+            "Try three small portions alongside a plate of grilled vegetables or place the dressing beneath a pile of leaves. If the salad is meant to be evenly coated, toss it with a spoonable dressing. Use the siphon for the part you want to remain visible on the finished plate."
+          ],
+          [
+            "Separate the garnish from the base",
+            "Keep chopped herbs, grated zest and toasted seeds for the plate. Follow the tested recipe and the instructions for your exact siphon, including the fill limit and approved charger format. The linked iSi recipe describes its own setup. Check your equipment manual before applying it to another model."
+          ],
+          [
+            "Test one plate before service",
+            "Taste a bite with dressing and garnish together. Adjust the portion, then note the amount and placement on the kitchen’s recipe card. Keep the ingredient information available to staff and follow your kitchen’s chilled holding procedure."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe culinary cream charger cylinder from the product page",
+        "read": "Read the yogurt dressing guide",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi’s yogurt and sour cream dressing recipe"
+      },
+      "nl": {
+        "title": "Zo serveer je een luchtige yoghurtdressing met een culinaire sifon",
+        "description": "Maak een gladde yoghurtdressing voor de sifon. Proef hem bij de salade, voeg hem toe bij het uitserveren en werk af met verse kruiden.",
+        "lead": "Gebruik een gladde, gekoelde yoghurtdressing volgens een recept dat geschikt is voor jouw sifon. Proef de dressing vooraf bij de salade en voeg hem toe zodra het bord klaarstaat. Strooi verse kruiden over het bord voor extra smaak en structuur.",
+        "sections": [
+          [
+            "Kies een gladde basis die bij het gerecht past",
+            "Begin met een recept van de fabrikant, zoals de dressing met yoghurt en zure room van iSi. Klop de basis apart glad en proef een lepel bij het gerecht. Bij geroosterde biet kun je een frissere, zuurdere dressing proberen. Proef bij bittere slablaadjes of iets zoets het gerecht beter in balans brengt."
+          ],
+          [
+            "Bepaal waar de dressing op het bord komt",
+            "Probeer drie kleine porties naast gegrilde groenten of leg wat dressing onder een toef sla. Moet de dressing overal tussen de blaadjes komen? Meng de salade dan met een schenkbare dressing. Gebruik de sifon voor de dressing die zichtbaar moet blijven op het bord."
+          ],
+          [
+            "Houd de garnering apart",
+            "Bewaar gehakte kruiden, geraspte citrusschil en geroosterde pitten voor op het bord. Volg het geteste recept en de handleiding van jouw sifon, waaronder de vulgrens en het goedgekeurde patroonformaat. Het iSi-recept beschrijft de bijbehorende apparatuur. Raadpleeg je eigen handleiding voordat je het recept voor een ander model gebruikt."
+          ],
+          [
+            "Proef één bord vóór de service",
+            "Proef een hap met de dressing en de garnering samen. Pas de portie aan en noteer op de receptkaart hoeveel dressing je gebruikt en waar die op het bord komt. Houd de ingrediënteninformatie beschikbaar en volg de koelprocedure van je keuken."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe-cilinder voor culinair gebruik op de bestaande productfoto",
+        "read": "Lees de yoghurtdressinggids",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Recept voor yoghurt en zure room van iSi"
+      },
+      "fr": {
+        "title": "Servir une sauce légère au yaourt avec un siphon culinaire",
+        "description": "Préparez une sauce lisse au yaourt, goûtez-la avec la salade et ajoutez les herbes fraîches au dressage.",
+        "lead": "Préparez une sauce au yaourt lisse et froide avec une recette adaptée à votre siphon. Goûtez-la avec la salade avant le service, puis ajoutez-la au moment du dressage. Parsemez l’assiette d’herbes fraîches pour apporter du goût et de la texture.",
+        "sections": [
+          [
+            "Choisir une base lisse adaptée au plat",
+            "Commencez par une recette du fabricant, comme la sauce au yaourt et à la crème aigre d’iSi. Mélangez la base dans un bol jusqu’à ce qu’elle soit homogène et goûtez-la avec le plat. Avec des betteraves rôties, essayez une sauce plus acidulée. Avec des feuilles amères, goûtez pour voir si une touche sucrée équilibre le tout."
+          ],
+          [
+            "Décider où placer la sauce",
+            "Essayez trois petites touches près de légumes grillés ou une portion sous les feuilles. Si toute la salade doit être enrobée, mélangez-la avec une sauce à verser. Utilisez le siphon pour la portion qui doit rester visible dans l’assiette."
+          ],
+          [
+            "Garder les garnitures à part",
+            "Réservez les herbes hachées, les zestes et les graines grillées pour le dressage. Suivez la recette testée et la notice de votre siphon, notamment le niveau maximal et le format de cartouche approuvé. La recette iSi décrit son propre matériel. Vérifiez votre notice avant de l’adapter à un autre modèle."
+          ],
+          [
+            "Goûter une assiette avant le service",
+            "Goûtez la sauce et la garniture dans la même bouchée. Ajustez la portion et notez la quantité et le placement sur la fiche recette. Gardez les informations sur les ingrédients à disposition et suivez la procédure de conservation au froid de votre cuisine."
+          ]
+        ],
+        "photoAlt": "Cylindre culinaire Cream Deluxe sur la photo de la fiche produit",
+        "read": "Lire le guide de la sauce au yaourt",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Recette iSi de sauce au yaourt et à la crème aigre"
+      }
+    },
+    "datePublished": "2026-12-23T10:06:10+04:00",
+    "status": "deployment-pending"
   }
 ]
