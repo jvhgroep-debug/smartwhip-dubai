@@ -551,5 +551,106 @@
       "evidence": "HTTP 200 and byte-for-byte match with build for the three localized article and index URLs, sitemap, and existing product photograph."
     },
     "verifiedAt": "2026-12-23T10:07:27+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-25|1",
+    "publishAt": "2026-12-25T10:00:00+04:00",
+    "slug": "blog/chocolate-mousse-dessert-glasses/",
+    "photo": "/assets/smartwhip.webp",
+    "photoWidth": 92,
+    "photoHeight": 307,
+    "photoSource": "Existing Smartwhip Silver product photograph from the EN, NL and FR product pages.",
+    "source": "https://culinary.isi.com/en-GB/culinary/about-isi/isi-product-support/creative-whip-support",
+    "languages": {
+      "en": {
+        "title": "How to plate siphon chocolate mousse in dessert glasses",
+        "description": "Plate chocolate mousse neatly in dessert glasses. Test the chilled base, build each layer and add a crisp garnish at the last moment.",
+        "lead": "Use a chocolate mousse recipe designed for your culinary siphon. For clean layers, spoon the base into the glass first, dispense the mousse into the centre and add the crisp garnish just before serving.",
+        "sections": [
+          [
+            "Test the chocolate base before filling",
+            "A mousse that sets firmly in a bowl may be too thick for a siphon. Start with a tested siphon recipe and assess the texture at the temperature the recipe specifies. The iSi Creative Whip guide calls for a cold mixture and recommends a sieve to catch solids. Follow the fill limit and charger guidance for your own model."
+          ],
+          [
+            "Build the glass from the bottom up",
+            "Use a wide glass so a spoon can reach every layer. Spoon in a small amount of fruit compote or a thin layer of biscuit crumb. Dispense the mousse into the centre of the glass and leave space at the top for the finish."
+          ],
+          [
+            "Add crunch at the pass",
+            "Keep toasted biscuit crumbs or chocolate shavings in a separate container until the order is ready. Sprinkle them over the mousse just before serving. Taste a spoonful that reaches the bottom to decide whether the compote or crumb layer needs adjusting."
+          ],
+          [
+            "Set a reference portion",
+            "Weigh one finished serving, record how much goes into each layer and keep a photo for the team. Use the same glass on the next shift. Keep dairy and other ingredient information available and follow the kitchen’s chilled storage procedure."
+          ]
+        ],
+        "photoAlt": "Blue Smartwhip Silver culinary cream charger cylinder",
+        "read": "Read the chocolate mousse plating guide",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi Creative Whip manufacturer guide"
+      },
+      "nl": {
+        "title": "Zo dresseer je chocolademousse uit een sifon in glaasjes",
+        "description": "Maak nette laagjes chocolademousse in dessertglaasjes. Test de gekoelde basis en voeg de krokante garnering vlak voor het serveren toe.",
+        "lead": "Gebruik een recept voor chocolademousse dat geschikt is voor jouw culinaire sifon. Schep voor nette laagjes eerst de bodem in het glas, spuit de mousse in het midden en voeg de krokante garnering pas vlak voor het serveren toe.",
+        "sections": [
+          [
+            "Test de chocoladebasis vóór het vullen",
+            "Mousse die stevig opstijft in een kom kan te dik zijn voor een sifon. Begin met een getest sifonrecept en beoordeel de dikte op de temperatuur die in het recept staat. De handleiding van de iSi Creative Whip schrijft een koud mengsel voor en adviseert te zeven om vaste deeltjes op te vangen. Volg de vulgrens en de instructies voor patronen van jouw model."
+          ],
+          [
+            "Bouw het glas van onder naar boven op",
+            "Kies een breed glas waarin een lepel alle laagjes kan bereiken. Schep een beetje fruitcompote of een dun laagje koekkruim op de bodem. Spuit de mousse in het midden van het glas en laat bovenin ruimte voor de afwerking."
+          ],
+          [
+            "Voeg de krokante garnering bij het uitserveren toe",
+            "Houd geroosterde koekkruimels of chocoladeschaafsel apart tot de bestelling klaar is. Strooi ze vlak voor het serveren over de mousse. Proef een lepel met alle laagjes om te bepalen of de compote of kruimellaag moet worden aangepast."
+          ],
+          [
+            "Leg één voorbeeldportie vast",
+            "Weeg een afgewerkte portie, noteer hoeveel er in elk laagje gaat en bewaar een foto voor het team. Gebruik bij de volgende dienst hetzelfde glas. Houd de informatie over zuivel en andere ingrediënten beschikbaar en volg de koelprocedure van je keuken."
+          ]
+        ],
+        "photoAlt": "Blauwe Smartwhip Silver-cilinder voor culinair gebruik",
+        "read": "Lees de gids voor chocolademousse in glaasjes",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Handleiding van iSi voor de Creative Whip"
+      },
+      "fr": {
+        "title": "Dresser une mousse au chocolat au siphon en verrines",
+        "description": "Dressez des couches nettes dans vos verrines de mousse au chocolat. Testez la base froide et ajoutez la garniture croquante au dernier moment.",
+        "lead": "Utilisez une recette de mousse au chocolat adaptée à votre siphon culinaire. Pour obtenir des couches nettes, déposez d’abord la base dans le verre, dressez la mousse au centre et ajoutez la garniture croquante juste avant de servir.",
+        "sections": [
+          [
+            "Tester la base au chocolat avant de remplir le siphon",
+            "Une mousse qui prend fermement dans un bol peut être trop épaisse pour un siphon. Choisissez une recette testée pour cet usage et vérifiez sa texture à la température indiquée. La notice iSi Creative Whip prévoit un mélange froid et recommande un tamis pour retenir les morceaux. Respectez la limite de remplissage et les consignes de votre modèle concernant les cartouches."
+          ],
+          [
+            "Monter les verrines de bas en haut",
+            "Choisissez un verre assez large pour qu’une cuillère atteigne chaque couche. Déposez un peu de compote ou une fine couche de biscuit émietté au fond. Dressez la mousse au centre et gardez de la place pour la garniture."
+          ],
+          [
+            "Ajouter le croquant au dernier moment",
+            "Gardez les miettes de biscuit grillé ou les copeaux de chocolat à part jusqu’au service. Répartissez-les sur la mousse juste avant de servir. Goûtez une cuillerée qui atteint le fond pour ajuster si nécessaire la couche de compote ou de biscuit."
+          ],
+          [
+            "Fixer une portion de référence",
+            "Pesez une portion terminée, notez la quantité de chaque couche et gardez une photo pour l’équipe. Reprenez le même verre au service suivant. Tenez les informations sur les ingrédients laitiers et autres ingrédients à disposition et suivez la procédure de conservation au froid de la cuisine."
+          ]
+        ],
+        "photoAlt": "Cylindre bleu Smartwhip Silver pour usage culinaire",
+        "read": "Lire le guide de dressage de la mousse au chocolat",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Notice du fabricant iSi pour le Creative Whip"
+      }
+    },
+    "datePublished": "2026-12-25T10:01:32+04:00",
+    "status": "deployment-pending"
   }
 ]
