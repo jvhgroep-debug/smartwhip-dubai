@@ -662,5 +662,106 @@
       "evidence": "HTTP 200 and byte-for-byte match with build for all three localized articles and blog indexes, sitemap, and the existing product photograph."
     },
     "verifiedAt": "2026-12-25T10:02:30+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-28|1",
+    "publishAt": "2026-12-28T10:00:00+04:00",
+    "slug": "blog/whipped-cream-decorating-tips/",
+    "photo": "/assets/deluxe.webp",
+    "photoWidth": 114,
+    "photoHeight": 305,
+    "photoSource": "Existing Cream Deluxe product photograph used on the EN, NL and FR Cream Deluxe Cylinder pages. It illustrates the linked culinary supply, not the decorating tips.",
+    "source": "https://culinary.isi.com/en-GB/culinary/product/stainless-steel-tips",
+    "languages": {
+      "en": {
+        "title": "Which decorating tip should you use for whipped cream?",
+        "description": "Choose a straight, star or tulip tip for whipped cream. Compare the shapes on a test plate and check that the tip fits your dispenser model.",
+        "lead": "Choose a straight tip for smooth dots, a star tip for ridged rosettes or a tulip tip for a flower-like finish. Check that the tip is listed for your dispenser model before fitting it.",
+        "sections": [
+          [
+            "Use a straight tip for clean lines and dots",
+            "A straight opening suits a smooth dot beside a slice of cake or a short line of cream across a tart. For a dot, keep the tip in one place until the portion is large enough. Stop dispensing before lifting so the dot has a defined edge."
+          ],
+          [
+            "Use a star tip for ridges you want to see",
+            "Choose a star tip when the ridges are part of the presentation, such as a small rosette on a cupcake. Try one slow circle on a test plate. If the pattern looks crowded on the dessert, use a smaller rosette or leave more space between servings."
+          ],
+          [
+            "Try a tulip tip for a single focal point",
+            "Use a tulip tip for a flower-like finish on a wide dessert surface. Test the shape on the same surface you will serve it on. A tart gives the decoration room to show. A narrow glass can hide the edges, where a straight dot may read better."
+          ],
+          [
+            "Check the part number and set a standard",
+            "Compare the tip’s part number with the accessory list for your exact dispenser. iSi lists straight, star and tulip stainless steel tips for presentation. Follow your model’s instructions for fitting or changing a tip and for selecting chargers. Record the tip, portion and placement on the recipe card so the next shift can reproduce it."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe culinary cream charger cylinder from the product page",
+        "read": "Read the whipped cream tip guide",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi stainless steel decorating tips"
+      },
+      "nl": {
+        "title": "Welk spuitmondje gebruik je voor slagroom?",
+        "description": "Kies een recht, stervormig of tulpvormig spuitmondje voor slagroom. Vergelijk de vormen op een proefbord en controleer of het mondje op jouw model past.",
+        "lead": "Gebruik een recht spuitmondje voor gladde toefjes, een stervormig mondje voor rozetten met ribbels of een tulpvormig mondje voor een bloemvorm. Controleer of het mondje bij jouw model slagroomspuit hoort voordat je het monteert.",
+        "sections": [
+          [
+            "Gebruik een recht mondje voor gladde lijnen en toefjes",
+            "Een rechte opening is geschikt voor een glad toefje naast een plak cake of een kort lijntje room op een taartje. Houd het mondje op één plek tot het toefje groot genoeg is. Stop met spuiten voordat je het mondje optilt, zodat de rand netjes blijft."
+          ],
+          [
+            "Kies een stervormig mondje als de ribbels zichtbaar mogen zijn",
+            "Gebruik een stervormig mondje voor een rozet met zichtbare ribbels, bijvoorbeeld op een cupcake. Spuit op een proefbord één rustige cirkel. Oogt het patroon te druk op het dessert? Maak de rozet kleiner of laat meer ruimte tussen de toefjes."
+          ],
+          [
+            "Probeer een tulpvormig mondje voor één opvallend toefje",
+            "Gebruik een tulpvormig mondje voor een bloemvorm op een breed dessert. Test de vorm op hetzelfde oppervlak waarop je serveert. Op een taartje blijft het patroon goed zichtbaar. In een smal glaasje verdwijnen de randen soms uit het zicht en komt een glad toefje beter uit."
+          ],
+          [
+            "Controleer het onderdeelnummer en leg je keuze vast",
+            "Vergelijk het onderdeelnummer van het mondje met de lijst van accessoires voor jouw model. iSi heeft rechte, stervormige en tulpvormige roestvrijstalen mondjes voor het dresseren. Volg de handleiding van jouw model voor montage, wisselen en de keuze van patronen. Noteer op de receptkaart het mondje, de portie en de plek op het bord, zodat de volgende ploeg het kan namaken."
+          ]
+        ],
+        "photoAlt": "Cream Deluxe-cilinder voor culinair gebruik op de bestaande productfoto",
+        "read": "Lees de gids voor slagroomspuitmondjes",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Roestvrijstalen spuitmondjes van iSi"
+      },
+      "fr": {
+        "title": "Quel embout choisir pour dresser la crème fouettée ?",
+        "description": "Choisissez un embout droit, étoilé ou tulipe pour la crème fouettée. Comparez les formes sur une assiette et vérifiez la compatibilité avec votre siphon.",
+        "lead": "Choisissez un embout droit pour des points lisses, un embout étoilé pour des rosaces striées ou un embout tulipe pour un motif floral. Vérifiez que l’embout est prévu pour votre modèle avant de le monter.",
+        "sections": [
+          [
+            "Tracer des lignes et des points avec un embout droit",
+            "Une ouverture droite convient pour un point lisse à côté d’une part de gâteau ou un petit trait de crème sur une tartelette. Pour former un point, gardez l’embout immobile jusqu’à obtenir la portion souhaitée. Arrêtez de dresser avant de relever l’embout pour garder un contour net."
+          ],
+          [
+            "Choisir un embout étoilé pour des stries visibles",
+            "Utilisez un embout étoilé pour une petite rosace sur un cupcake. Essayez un cercle lent sur une assiette de test. Si le motif surcharge le dessert, réduisez la taille de la rosace ou espacez davantage les portions."
+          ],
+          [
+            "Utiliser un embout tulipe pour un motif central",
+            "Essayez un embout tulipe pour dessiner une fleur sur une surface assez large. Testez le rendu sur le support de service. Sur une tartelette, le motif reste visible. Dans une verrine étroite, les bords peuvent se perdre et un point lisse peut mieux ressortir."
+          ],
+          [
+            "Vérifier la référence et noter le dressage",
+            "Comparez la référence de l’embout à la liste des accessoires du modèle exact. iSi propose des embouts en acier inoxydable droits, étoilés et tulipes. Suivez la notice de votre modèle pour le montage, le changement d’embout et le choix des cartouches. Notez l’embout, la portion et son emplacement sur la fiche recette pour que l’équipe suivante puisse les reproduire."
+          ]
+        ],
+        "photoAlt": "Cylindre culinaire Cream Deluxe sur la photo de la fiche produit",
+        "read": "Lire le guide des embouts pour crème fouettée",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Embouts en acier inoxydable iSi"
+      }
+    },
+    "status": "deployment-pending",
+    "datePublished": "2026-12-28T10:00:00+04:00"
   }
 ]
