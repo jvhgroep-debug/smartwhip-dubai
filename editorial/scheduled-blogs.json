@@ -761,7 +761,17 @@
         "manual": "Embouts en acier inoxydable iSi"
       }
     },
-    "status": "deployment-pending",
-    "datePublished": "2026-12-28T10:00:00+04:00"
+    "status": "public-verified",
+    "datePublished": "2026-12-28T10:00:00+04:00",
+    "published": true,
+    "contentCommit": "5e1e6a0c3cb438b7ef24e7a23f2b363429d41322",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte match with build for all three localized articles and blog indexes, sitemap and existing product photograph."
+    },
+    "verifiedAt": "2026-12-28T10:00:57+04:00"
   }
 ]
