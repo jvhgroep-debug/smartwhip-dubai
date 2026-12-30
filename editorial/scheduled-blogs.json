@@ -773,5 +773,106 @@
       "evidence": "HTTP 200 and byte-for-byte match with build for all three localized articles and blog indexes, sitemap and existing product photograph."
     },
     "verifiedAt": "2026-12-28T10:00:57+04:00"
+  },
+  {
+    "slot": "creamchargersdubai.com|2026-12-30|1",
+    "publishAt": "2026-12-30T10:00:00+04:00",
+    "slug": "blog/can-a-cream-dispenser-be-used-for-warm-foam/",
+    "photo": "/assets/smartwhip.webp",
+    "photoWidth": 92,
+    "photoHeight": 307,
+    "photoSource": "Existing Smartwhip Silver product photograph from the English, Dutch and French product pages. It illustrates the culinary supply and does not depict either iSi model.",
+    "source": "https://sw.isi.com/media/31/18/b1/1744186297/WEB_947020412_GA_GWTW_kurz.pdf",
+    "languages": {
+      "en": {
+        "title": "Can a whipped cream dispenser be used for warm foam?",
+        "description": "Check whether your cream dispenser is approved for warm foam. Compare iSi holding instructions and learn how to serve a cold garnish on a warm dish.",
+        "lead": "Use a whipped cream dispenser for warm foam only if the manufacturer explicitly permits it for that model. Check how the mixture may be prepared and held. If your dispenser is for cold use, keep the topping cold and add it to the warm dish at the pass.",
+        "sections": [
+          [
+            "Find the exact model before planning the dish",
+            "Read the model name and capacity on the dispenser and find its instructions. Check the permitted preparation temperature, fill limit and approved charger. The temperature of the mixture in the dispenser is the relevant check. A warm bowl or plate does not make the mixture inside the dispenser suitable for hot use."
+          ],
+          [
+            "Check the holding method as well as the temperature",
+            "The iSi manual gives different instructions for the Gourmet Whip and Thermo Whip. It allows the Gourmet Whip to be kept warm in a water bath under the stated conditions. It forbids heating the Thermo Whip in a water bath, oven, microwave or on a cooker. Use the instructions for the model in your kitchen when planning how to hold the preparation between orders."
+          ],
+          [
+            "Plate a cold topping on a warm dish",
+            "For warm roasted carrot soup, prepare a separate cold cream topping using a recipe suited to your dispenser. Ladle the soup and add a small amount of topping just before it leaves the kitchen. Taste one bowl with the topping in place to check the balance of temperature and flavour."
+          ],
+          [
+            "Write the method on the recipe card",
+            "Record the dispenser model, the approved charger format, the preparation temperature and any holding method the manual permits. Keep the instructions at the station. When comparing culinary supplies, use the manufacturer’s requirements for the actual dispenser."
+          ]
+        ],
+        "photoAlt": "Blue Smartwhip Silver culinary cream charger cylinder",
+        "read": "Read the guide to warm culinary foam",
+        "back": "Back to the blog",
+        "products": "View culinary cream charger product details",
+        "contact": "Contact via WhatsApp",
+        "manual": "iSi Gourmet Whip and Thermo Whip manufacturer manual"
+      },
+      "nl": {
+        "title": "Kun je een slagroomspuit gebruiken voor warm schuim?",
+        "description": "Controleer of jouw slagroomspuit geschikt is voor warm schuim. Vergelijk de warmhoudinstructies van iSi en leer hoe je koude room serveert op een warm gerecht.",
+        "lead": "Gebruik een slagroomspuit voor warm schuim alleen als de fabrikant dat voor jouw model uitdrukkelijk toestaat. Controleer hoe je het mengsel mag bereiden en warmhouden. Is jouw slagroomspuit bedoeld voor koude bereidingen, houd de topping dan koud en voeg die vlak voor het uitserveren aan het warme gerecht toe.",
+        "sections": [
+          [
+            "Zoek het exacte model op voordat je het gerecht plant",
+            "Lees de modelnaam en inhoud af op de slagroomspuit en zoek de handleiding erbij. Controleer de toegestane temperatuur van de bereiding, de vulgrens en het goedgekeurde patroon. Het gaat om de temperatuur van het mengsel in de spuit. Een warm bord of een warme kom geeft geen uitsluitsel over de geschiktheid van het apparaat voor warm gebruik."
+          ],
+          [
+            "Controleer ook de warmhoudmethode",
+            "De iSi-handleiding geeft verschillende instructies voor de Gourmet Whip en de Thermo Whip. De Gourmet Whip mag je onder de genoemde voorwaarden au bain-marie warmhouden. De Thermo Whip mag je volgens iSi niet verwarmen in een waterbad, oven, magnetron of op het fornuis. Volg de aanwijzingen voor het model dat je in de keuken gebruikt."
+          ],
+          [
+            "Serveer een koude topping op een warm gerecht",
+            "Maak bij warme soep van geroosterde wortel een aparte koude roomtopping volgens een recept dat bij jouw slagroomspuit past. Schep de soep in de kom en voeg een beetje topping toe vlak voordat de kom de keuken verlaat. Proef één kom met topping om de temperatuur en smaak samen te beoordelen."
+          ],
+          [
+            "Noteer de werkwijze op de receptkaart",
+            "Noteer het model, het goedgekeurde patroonformaat, de bereidingstemperatuur en de warmhoudmethode die de handleiding eventueel toestaat. Bewaar de instructies bij de werkplek. Vergelijk culinaire benodigdheden aan de hand van de eisen voor jouw apparaat."
+          ]
+        ],
+        "photoAlt": "Blauwe Smartwhip Silver-cilinder voor culinair gebruik",
+        "read": "Lees de gids voor warm schuim",
+        "back": "Terug naar het blogoverzicht",
+        "products": "Bekijk de culinaire productinformatie",
+        "contact": "Contact via WhatsApp",
+        "manual": "Handleiding van iSi voor de Gourmet Whip en Thermo Whip"
+      },
+      "fr": {
+        "title": "Peut-on utiliser un siphon à chantilly pour une mousse chaude ?",
+        "description": "Vérifiez si votre siphon convient aux mousses chaudes. Comparez les consignes iSi et découvrez comment garnir un plat chaud de crème froide.",
+        "lead": "Utilisez un siphon pour une mousse chaude uniquement si le fabricant autorise cet usage pour votre modèle. Vérifiez comment préparer et maintenir le mélange. Si votre siphon est prévu pour les préparations froides, gardez la garniture froide et ajoutez-la au moment du service.",
+        "sections": [
+          [
+            "Identifier le modèle avant de préparer le plat",
+            "Relevez le modèle et la capacité inscrits sur le siphon et consultez sa notice. Vérifiez la température de préparation autorisée, le niveau maximal et les cartouches approuvées. La température à contrôler est celle du mélange dans le siphon. Une assiette chaude ne permet pas de déterminer si le siphon accepte une préparation chaude."
+          ],
+          [
+            "Vérifier la méthode de maintien au chaud",
+            "La notice iSi distingue le Gourmet Whip du Thermo Whip. Le Gourmet Whip peut être maintenu au chaud au bain-marie dans les conditions indiquées. Le Thermo Whip ne doit pas être chauffé au bain-marie, au four, au micro-ondes ou sur une cuisinière. Suivez les instructions du modèle utilisé en cuisine."
+          ],
+          [
+            "Ajouter une garniture froide à un plat chaud",
+            "Pour une soupe chaude de carottes rôties, préparez une garniture froide à base de crème avec une recette adaptée au siphon. Versez la soupe et ajoutez une petite quantité de garniture juste avant le service. Goûtez un bol garni pour vérifier l’équilibre des températures et des saveurs."
+          ],
+          [
+            "Noter la méthode sur la fiche recette",
+            "Notez le modèle, le format de cartouche approuvé, la température de préparation et la méthode de maintien éventuellement autorisée. Gardez la notice près du poste. Comparez les consommables culinaires à partir des exigences de votre appareil."
+          ]
+        ],
+        "photoAlt": "Cylindre bleu Smartwhip Silver pour usage culinaire",
+        "read": "Lire le guide des mousses chaudes",
+        "back": "Retour au blog",
+        "products": "Voir les fiches des produits culinaires",
+        "contact": "Contact via WhatsApp",
+        "manual": "Notice iSi Gourmet Whip et Thermo Whip"
+      }
+    },
+    "status": "deployment-pending",
+    "datePublished": "2026-12-30T10:00:00+04:00"
   }
 ]
