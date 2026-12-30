@@ -872,7 +872,17 @@
         "manual": "Notice iSi Gourmet Whip et Thermo Whip"
       }
     },
-    "status": "deployment-pending",
-    "datePublished": "2026-12-30T10:00:00+04:00"
+    "status": "public-verified",
+    "datePublished": "2026-12-30T10:00:00+04:00",
+    "published": true,
+    "contentCommit": "dc2a3e7905ab6e6a7594648f515f528e73252101",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte match with build for all localized articles and blog indexes, sitemap and existing product photograph."
+    },
+    "verifiedAt": "2026-12-30T10:00:29+04:00"
   }
 ]
