@@ -983,7 +983,17 @@
         "manual": "Consignes de sécurité et de stockage de Smartwhip"
       }
     },
-    "status": "deployment-pending",
-    "datePublished": "2027-01-01T10:00:00+04:00"
+    "status": "public-verified",
+    "datePublished": "2027-01-01T10:00:00+04:00",
+    "published": true,
+    "contentCommit": "b78d3282597107c5db664c6e2cda13246fdb97cc",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "branch": "main",
+      "status": "public-verified",
+      "deploymentId": null,
+      "evidence": "HTTP 200 and byte-for-byte match with build for all localized articles and blog indexes, sitemap and existing product photograph."
+    },
+    "verifiedAt": "2027-01-01T10:00:31+04:00"
   }
 ]
